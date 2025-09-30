@@ -1,0 +1,6 @@
+faiss-cpu
+openai
+streamlit
+pytest
+python-dotenv
+nltk
